@@ -1,0 +1,12 @@
+﻿  Array.cpp
+  main.cpp
+C:\Users\hong\Desktop\data-structure-lab-2026-4-real\Lec04_Array_Class\Lec04_Array_Class\Array.cpp(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+C:\Users\hong\Desktop\data-structure-lab-2026-4-real\Lec04_Array_Class\Lec04_Array_Class\Array.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'Array.cpp'을(를) 컴파일하는 중)
+  
+C:\Users\hong\Desktop\data-structure-lab-2026-4-real\Lec04_Array_Class\Lec04_Array_Class\main.cpp(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+C:\Users\hong\Desktop\data-structure-lab-2026-4-real\Lec04_Array_Class\Lec04_Array_Class\Array.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'main.cpp'을(를) 컴파일하는 중)
+  
+C:\Users\hong\Desktop\data-structure-lab-2026-4-real\Lec04_Array_Class\Lec04_Array_Class\main.cpp(22,41): error C2065: 'max_brightness': 선언되지 않은 식별자입니다.
+  코드를 생성하고 있습니다...

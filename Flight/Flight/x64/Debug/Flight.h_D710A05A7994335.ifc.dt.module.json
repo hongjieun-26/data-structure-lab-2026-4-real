@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\Flight.obj",
+            "outputs": [
+                "x64\\Debug\\Flight.h_D710A05A7994335.ifc.dt.module.json",
+                "x64\\Debug\\Flight.h_D710A05A7994335.ifc.dt.d.json",
+                "x64\\Debug\\Flight.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\hong\\Desktop\\data-structure-lab-2026-4-real\\Flight\\Flight\\Flight.h",
+                    "source-path": "c:\\users\\hong\\desktop\\data-structure-lab-2026-4-real\\flight\\flight\\flight.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
